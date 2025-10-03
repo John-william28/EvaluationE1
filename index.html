@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>WebCraft Solutions — Portfolio</title>
+<link rel="stylesheet" href="./css/style.css" />
+<meta name="description" content="Portfolio de l'agence WebCraft Solutions — projets web et mobile" />
+</head>
+<body>
+<header class="site-header" role="banner">
+<div class="container header-inner">
+<div class="logo" aria-label="WebCraft Solutions, retour à l'accueil">
+
+<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<rect x="1" y="3" width="16" height="12" rx="1.5" fill="var(--brand-dark)"></rect>
+<circle cx="9" cy="9" r="2.5" fill="var(--accent)"></circle>
+</svg>
+
+<a href="index.html" class="brand">WebCraft <span class="brand--light">Solutions</span></a>
+</div>
+<nav class="main-nav" role="navigation" aria-label="Navigation principale">
+<ul>
+<li><a href="./index.html" aria-current="page">Accueil</a></li>
+<li><a href="./about.html">À propos</a></li>
+<li><a href="./contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+
+<section class="hero" id="hero" role="region" aria-label="Présentation de l'agence">
+<div class="container hero-inner">
+<h1 class="hero-title">Nous craftons des expériences web robustes</h1>
+<p class="hero-subtitle">Solutions web & mobile — performance, accessibilité, design.</p>
+<div class="hero-cta">
+<a href="#portfolio" class="btn">Voir nos projets</a>
+</div>
+</div>
+</section>
+
+<section id="portfolio" class="container portfolio-section" role="region" aria-label="Portfolio de projets">
+<div class="portfolio-controls">
+<div class="filters" role="toolbar" aria-label="Filtrer les projets par technologie">
+<button class="filter-btn active" data-tech="all" aria-pressed="true">Tous</button>
+
+<div id="tech-buttons" class="tech-buttons"></div>
+</div>
+<div class="search-and-pagination">
+<input id="searchInput" type="search" placeholder="Rechercher par titre ou client" aria-label="Rechercher des projets" />
+<div id="pagination" class="pagination" aria-label="Pagination projets"></div>
+</div>
+</div>
+<div id="projectsGrid" class="projects-grid" aria-live="polite">
+
+</div>
+</section>
+</main>
+
+<div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+<div class="modal-content" role="document">
+<button class="modal-close" id="modalClose" aria-label="Fermer la fenêtre">✕</button>
+<div id="modalBody"></div>
+</div>
+<div class="modal-backdrop" tabindex="-1"></div>
+</div>
+<footer class="site-footer" role="contentinfo" id="contact">
+<div class="container">
+<p>© <span id="year"></span> WebCraft Solutions — Tous droits réservés</p>
+<div class="socials" aria-label="Réseaux sociaux">
+<a href="#" aria-label="Twitter (simulé)">Twitter</a> ·
+<a href="#" aria-label="LinkedIn (simulé)">LinkedIn</a> ·
+<a href="#" aria-label="GitHub (simulé)">GitHub</a>
+</div>
+</div>
+</footer>
+<script type="module" src="js/scriptindex.js"></script>
+</body>
+</html>
